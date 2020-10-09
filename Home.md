@@ -3,4 +3,4 @@ If all you want to do is get your Hudl 1 working again, and flashing new firmwar
 Otherwise here are instructions for getting going again with the TMF Custom ROM - a modifed firmware for your Hudl 1 device.
 
 - [Flashing from a Windows Computer using RK Batch Tool](https://github.com/remay/tmf-hudl/wiki/Flashing-from-a-Windows-Computer-using-RK-Batch-Tool)
-- Flashing from any Computer using a bootable USB Flash Drive
+- [Flashing from any Computer using a bootable USB Flash Drive](https://github.com/remay/tmf-hudl/wiki/Flashing-from-any-Computer-using-a-bootable-USB-Flash-Drive)
