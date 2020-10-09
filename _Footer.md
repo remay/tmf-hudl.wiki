@@ -1,1 +1,1 @@
-![](images/tmf-custom-rom-white.png)
+![](images/tmf-custom-rom.png)
