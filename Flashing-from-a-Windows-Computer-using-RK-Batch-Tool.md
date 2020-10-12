@@ -6,15 +6,19 @@ We need to perform these steps:
 - Flash the TMF Custom ROM firmware
 - Perform the post install steps
 
-Details to be written here ....
-
-# A collapsible section with markdown
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Step 1: Install the RockChip USB Device Drivers</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
+     Working version: v4.4 (v4.8 did not work for me)
+  2. Extract and run the assistant, click 'install' button to install the drivers, accepting the dialogs as needed
+  3. For Windows 8.1 and higher you need to add a registry key to cater for the RockChip bootloader in the HUdl
+     advertising itself as USB v2.1 compatible, btu not following the spec correctly.
+     copy this text into a file with a `.reg` extension and double click it to apply the chnage to the registry:
+````
+Windows Registry Editor Version 5.00
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Contro l\usbflags\2207300B0100]
+"SkipBOSDescriptorQuery"=hex:01,00,00,00
+
+
 </details>
