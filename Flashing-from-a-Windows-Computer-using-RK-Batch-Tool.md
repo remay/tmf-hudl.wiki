@@ -7,3 +7,14 @@ We need to perform these steps:
 - Perform the post install steps
 
 Details to be written here ....
+
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
