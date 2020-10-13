@@ -11,7 +11,8 @@ If you have installed any other version, then click the 'uninstall' button first
 3. For Windows 8.1 and higher you need to add a registry key to cater for the RockChip bootloader in the Hudl
 advertising itself as USB v2.1 compatible, but not following the spec correctly.
 Copy this text into a file with a `.reg` extension and double click it, accepting the warnings, to apply the change to the registry:
-```Windows Registry Editor Version 5.00
+```
+Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\usbflags\2207300B0100]
 "SkipBOSDescriptorQuery"=hex:01,00,00,00
 ```
