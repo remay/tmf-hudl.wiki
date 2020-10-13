@@ -95,6 +95,7 @@ indicate that the Hudl is no longer in flash mode.
     * The first time you should see the 'Powered by Android' screen, and then see the Hudl in recovery mode erasing the
 and cache partitions, before rebooting again ...
     * The second reboot should show the 'Powered by Android' screen, followed by the Hudl splashscreen.
+
 The first full boot will take longer than you are used to as teh device sets itself up for the first time.  If all is well you will
 end up at the desktop.
 </details>
