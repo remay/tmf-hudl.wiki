@@ -69,10 +69,18 @@ you will see a 'Rockusb Device' under the 'Class for rockusb devices' heading.
 <details>
 <summary>Step 5: Flash the TMF Custom ROM firmware</summary>
 
-1. Load the `*.img' file into RK Batch Tool
-2. Check fro firmware completed loading and green light for connected device.
-3. Click 'Restore'
-4. Wait for flash to complete, device should be rebooted automatically, clear /data and /cache from recover and then reboot to a working tablet.
+1. If your Hudl is connected correctly, then RK Batch Tool will show a Green square towards the bottom.
+If it doesn't, then go back and ensure the previous steps have been completed correctly.
+2. Click the '...' button in the top right of RK Batch Tool.
+
+<p align="center"><img src="images/rkbatchtool-select-img.png alt="Batch Tool - green square and select firmware" width="350"/></p>
+
+3. Browse and select the `.img' file that you downloaded in Step 3.  Click OK and wait for the image file to load into RK Batch Tool.
+4. Click 'Restore'
+
+<p align="center"><img src="images/rkbatchtool-loaded.png alt="Batch Tool - firmware loaded and Restore pressed" width="350"/></p>
+
+5. Wait for flash to complete, device should be rebooted automatically, clear /data and /cache from recover and then reboot to a working tablet.
 </details>
 
 <details>
