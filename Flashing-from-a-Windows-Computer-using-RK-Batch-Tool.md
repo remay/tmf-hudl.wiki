@@ -8,7 +8,7 @@ Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https:
 they did not allow me to flash my Hudls)
 2. Extract and run the assistant, click 'install' button to install the drivers, accepting the dialogs as needed.
 If you have installed any other version, then click the 'uninstall' button first to remove the other version.
-3. For *Windows 8.1 and higher* you need to add a registry key to cater for the RockChip bootloader in the Hudl
+3. For **Windows 8.1 and higher** you need to add a registry key to cater for the RockChip bootloader in the Hudl
 advertising itself as USB v2.1 compatible, but not following the spec correctly.
 Copy this text into a file with a `.reg` extension and double click it, accepting the warnings, to apply the change to the registry:
 ```
