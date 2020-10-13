@@ -6,7 +6,6 @@ You need perform these steps (click on the '' to expand each step in turn:
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
 Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip) - although these versions appear to install correctly
 they did not allow me to flash my Hudls)
-![Driver Assistant UI](images/driver-assistant.png =250x)
 
 <img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/>
 
