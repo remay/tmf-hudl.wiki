@@ -8,6 +8,7 @@ We need to perform these steps:
 
 <details>
 <summary>
+
 # Step 1: Install the RockChip USB Device Drivers   
 </summary>
   
