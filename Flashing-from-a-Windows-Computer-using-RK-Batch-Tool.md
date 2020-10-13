@@ -20,6 +20,7 @@ Windows Registry Editor Version 5.00
 
 <details>
 <summary>Step 2: Install the RockChip Batch Tool program</summary>
+
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-batch-tool
 Working version: v1.8 (latest at the time of writing)
 2. Extract the files from the download and run the `RkBatchTool.exe` program
@@ -27,12 +28,14 @@ Working version: v1.8 (latest at the time of writing)
 
 <details>
 <summary>Step 3: Download and unpack the TMF Custom ROM Firmware</summary>
+
 Download the latest TMF Custom ROM from the [Releases page of this repository](https://github.com/remay/tmf-hudl-releases).
 Extract the `.img` file from the download.
 </details>
 
 <details>
 <summary>Step 4: Connect your Hudl to the computer in flash mode</summary>
+
 1. Connect your Hudl to your computer using a USB Cable and put it into bootloader/flashing mode:
   * Option A: With the device powered off and not connected to the computer, press and hold the volume+
 button and keep holding it while connecting the USB cable to the computer.  Hold for another few seconds.
@@ -46,6 +49,7 @@ If you see a dialog [TBD Details] when connecting your device then you are not i
 
 <details>
 <summary>Step 5: Flash the TMF Custom ROM firmware</summary>
+
 1. Load the `*.img' file into RK Batch Tool
 2. Check fro firmware completed loading and green light for connected device.
 3. Click 'Restore'
@@ -54,6 +58,7 @@ If you see a dialog [TBD Details] when connecting your device then you are not i
 
 <details>
 <summary>Step 7: Perform the post install steps</summary>
+
 1. Step through he last of the Tesco branding.
 2. Set up Wifi
 3. Check location settings
