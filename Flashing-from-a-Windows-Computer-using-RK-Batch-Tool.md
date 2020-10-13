@@ -9,7 +9,7 @@ they did not allow me to flash my Hudls)
 2. Extract and run the assistant `DriverInstall.exe`, click 'install' button to install the drivers, accepting the dialogs as needed.
 If you have installed any other version, then click the 'uninstall' button first to remove the other version.
 
-<p align="center"><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
+<p align="center"><img src="images/driver-assistant-uac.png" alt="Driver Assistant UAC" width="250"/><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
 
 3. For **Windows 8.1 and higher** you need to add a registry key to cater for the RockChip bootloader in the Hudl
 advertising itself as USB v2.1 compatible, but not following the spec correctly.
@@ -19,10 +19,6 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\usbflags\2207300B0100]
 "SkipBOSDescriptorQuery"=hex:01,00,00,00
 ```
-
-
-<p align="center"><img src="images/driver-assistant-uac.png" alt="Driver Assistant UAC" width="250"/><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
-
 </details>
 
 <details>
