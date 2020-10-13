@@ -5,7 +5,7 @@ Otherwise here are instructions for getting going again with the TMF Custom ROM 
 - [Flashing from a Windows Computer using RK Batch Tool](https://github.com/remay/tmf-hudl/wiki/Flashing-from-a-Windows-Computer-using-RK-Batch-Tool)
 - [Flashing from any Computer using a bootable USB Flash Drive](https://github.com/remay/tmf-hudl/wiki/Flashing-from-any-Computer-using-a-bootable-USB-Flash-Drive)
 
-## What this custom firmware does
+# What this custom firmware does
 
 1. Removes the annoying start-up sound, and adds branding to the start-up splashscreen so that it's easy to tell that this modified firware is installed.
 2. Disables the Setup Wizard, so that on first boot you end up directly at the desktop.  There are a few post install steps that you shoudl take.
