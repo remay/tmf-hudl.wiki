@@ -8,9 +8,7 @@ We need to perform these steps:
 
 <details>
 <summary>
-
-# Step 1: Install the RockChip USB Device Drivers
-
+# Step 1: Install the RockChip USB Device Drivers   
 </summary>
   
   1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
