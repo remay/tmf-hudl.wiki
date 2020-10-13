@@ -1,10 +1,13 @@
-You need perform these steps:
+You need perform these steps (click on the '' to expand each step in turn:
 
 <details>
 <summary>Step 1: Install the RockChip USB Device Drivers</summary>
   
   1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
      Working version: v4.4 (v4.8 did not work for me)
+
+Test with lastest from RockChip Direct: https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip
+
   2. Extract and run the assistant, click 'install' button to install the drivers, accepting the dialogs as needed
   3. For Windows 8.1 and higher you need to add a registry key to cater for the RockChip bootloader in the Hudl
      advertising itself as USB v2.1 compatible, but not following the spec correctly.
