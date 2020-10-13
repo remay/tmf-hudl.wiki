@@ -101,12 +101,15 @@ end up at the desktop.
 </details>
 
 <details>
-<summary>Step 7: Perform the post install steps</summary>
+<summary>Step 6: Perform the post install steps</summary>
 
-1. Step through he last of the Tesco branding.
-2. Set up Wifi
-3. Check location settings
-4. Allow play store to update
-5. Update play services
-6. update other apps
+1. There is still a little bit of the old Tesco modification left:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
+2. Launch the Settings app from the App Drawer and:
+    * Set up a Wifi/internet connection
+    * Check the location settings, and agree to the privacy notice if needed.
+3. Give the device a bit of time (5 minutes) for the play store to update, and once updated launch the Play Store.
+5. You should now get a notification that Play Servers needs updating.  Click on the notification to open the correct page in the Play Store, and click 'Update' once the Play Services page appears.  Allow the update to complete.
+6. Go to the 'My Apps' section of the App Store and update all the other pre-installed applications.
+
+Congratulations, you have turned an expensive paperweight back into a functioning Android Tablet.
 </details>
