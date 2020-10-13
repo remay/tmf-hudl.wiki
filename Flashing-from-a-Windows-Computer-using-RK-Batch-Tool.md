@@ -6,11 +6,11 @@ You need perform these steps (click on the '' to expand each step in turn:
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
 Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip) - although these versions appear to install correctly
 they did not allow me to flash my Hudls)
+2. Extract and run the assistant `DriverInstall.exe`, click 'install' button to install the drivers, accepting the dialogs as needed.
+If you have installed any other version, then click the 'uninstall' button first to remove the other version.
 
 <p align="center"><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
 
-2. Extract and run the assistant `DriverInstall.exe`, click 'install' button to install the drivers, accepting the dialogs as needed.
-If you have installed any other version, then click the 'uninstall' button first to remove the other version.
 3. For **Windows 8.1 and higher** you need to add a registry key to cater for the RockChip bootloader in the Hudl
 advertising itself as USB v2.1 compatible, but not following the spec correctly.
 Copy this text into a file with a `.reg` extension and double click it, accepting the warnings, to apply the change to the registry:
@@ -19,6 +19,10 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\usbflags\2207300B0100]
 "SkipBOSDescriptorQuery"=hex:01,00,00,00
 ```
+
+
+<p align="center"><img src="images/driver-assistant-uac.png" alt="Driver Assistant UAC" width="250"/><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
+
 </details>
 
 <details>
