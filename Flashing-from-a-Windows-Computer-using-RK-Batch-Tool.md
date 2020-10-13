@@ -52,8 +52,10 @@ button and press the reset button through the small hole on the back of the case
 
 <p align="center"><img src="images/reset-hole.jpg" alt="Hudl reset switch" width="250"/></p>
 
-2. If you have installed the drivers correctly and got the Hudl into bootloader/flash mode then you will see a 'Rockusb Device'
-under the 'Class for rockusb devices' heading.
+2. If you have installed the drivers correctly and got the Hudl into bootloader/flash mode then if you open Device Manager
+you will see a 'Rockusb Device' under the 'Class for rockusb devices' heading.
+
+<p align="center"><img src="images/device-manager-rockchip.png" alt="Hudl reset switch" width="250"/></p>
 
 If you see a dialog [TBD Details] when connecting your device then you are not in flash mode or need to run the registy thing from above and try again.
 </details>
