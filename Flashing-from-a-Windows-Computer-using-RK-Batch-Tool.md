@@ -80,7 +80,23 @@ If it doesn't, then go back and ensure the previous steps have been completed co
 
 <p align="center"><img src="images/rkbatchtool-loaded.png" alt="Batch Tool - firmware loaded and Restore pressed" width="350"/></p>
 
-5. Wait for flash to complete, device should be rebooted automatically, clear /data and /cache from recover and then reboot to a working tablet.
+5. If all goes well then messages will scroll in the window while the device is prepared to receive the new image,
+and then the green square will turn yellow and start to flash, and messages below the square will show the percentage
+complete for both download and then verification.
+
+<p align="center"><img src="images/rkbatchtool-flashing.png" alt="Batch Tool - flashing" width="350"/></p>
+
+6. When the flash completes the tool shoild report success and reboot the Hudl - indicated by the square going grey to
+indicate that the Hudl is no longer in flash mode.
+
+<p align="center"><img src="images/rkbatchtool-flashed.png" alt="Batch Tool - flash complete" width="350"/></p>
+
+7. The Hudl should reboot twice:
+    * The first time you should see the 'Powered by Android' screen, and then see the Hudl in recovery mode erasing the
+and cache partitions, before rebooting again ...
+    * The second reboot should show the 'Powered by Android' screen, followed by the Hudl splashscreen.
+The first full boot will take longer than you are used to as teh device sets itself up for the first time.  If all is well you will
+end up at the desktop.
 </details>
 
 <details>
