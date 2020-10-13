@@ -45,10 +45,13 @@ Extract the `.img` file from the download.
 <summary>Step 4: Connect your Hudl to the computer in flash mode</summary>
 
 1. Connect your Hudl to your computer using a USB Cable and put it into bootloader/flashing mode:
-    * Option A: With the device powered off and not connected to the computer, press and hold the volume+
+    * Option A: With your Hudl powered off and not connected to the computer, press and hold the volume+
 button and keep holding it while connecting the USB cable to the computer.  Hold for another few seconds.
-    * Option B: With the device in any state and connected to the computer by USB then hold the volume+
+    * Option B: With your HUdl in any state and connected to the computer by USB then hold the volume+
 button and press the reset button through the small hole on the back of the case (with a SIM removal tool or paperclip).
+
+<p align="center"><img src="images/reset-hole.jpg" alt="Hudl reset switch" width="250"/></p>
+
 2. If you have installed the drivers correctly and got the Hudl into bootloader/flash mode then you will see a 'Rockusb Device'
 under the 'Class for rockusb devices' heading.
 
