@@ -6,6 +6,7 @@ You need perform these steps (click on the '' to expand each step in turn:
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
 Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip) - although these versions appear to install correctly
 they did not allow me to flash my Hudls)
+![Driver Assistant UI](images/driver-assistant.png)
 2. Extract and run the assistant `DriverInstall.exe`, click 'install' button to install the drivers, accepting the dialogs as needed.
 If you have installed any other version, then click the 'uninstall' button first to remove the other version.
 3. For **Windows 8.1 and higher** you need to add a registry key to cater for the RockChip bootloader in the Hudl
