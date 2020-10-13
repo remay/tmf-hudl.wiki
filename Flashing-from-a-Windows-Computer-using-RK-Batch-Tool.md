@@ -1,4 +1,4 @@
-You need perform these steps (click on the '' to expand each step in turn:
+You need perform these steps (click to expand each step in turn):
 
 <details>
 <summary>Step 1: Install the RockChip USB Device Drivers</summary>
