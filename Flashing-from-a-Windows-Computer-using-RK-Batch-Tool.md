@@ -3,6 +3,7 @@ You need perform these steps (click to expand each step in turn):
 <details>
 <summary>Step 1: Install the RockChip USB Device Drivers</summary>
 
+
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-driver-assistant
 Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip) - although these versions appear to install correctly
 they did not allow me to flash my Hudls)
