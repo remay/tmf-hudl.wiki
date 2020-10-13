@@ -28,7 +28,7 @@ Windows Registry Editor Version 5.00
 
 1. Download the RockChip Driver Assistant from https://androidmtk.com/download-rockchip-batch-tool
 Working version: v1.8 (latest at the time of writing)
-2. Extract the files from the download and run the `RkBatchTool.exe` program
+2. Extract the files from the download and run the `RkBatchTool.exe` program, accepting the dialogs as necessary.
 </details>
 
 <details>
