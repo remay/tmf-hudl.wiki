@@ -55,9 +55,15 @@ button and press the reset button through the small hole on the back of the case
 2. If you have installed the drivers correctly and got the Hudl into bootloader/flash mode then if you open Device Manager
 you will see a 'Rockusb Device' under the 'Class for rockusb devices' heading.
 
-<p align="center"><img src="images/device-manager-rockchip.png" alt="Hudl reset switch" width="250"/></p>
+<p align="center"><img src="images/device-manager-rockchip.png" alt="Device Manager with Rockchip device" width="250"/></p>
 
-If you see a dialog [TBD Details] when connecting your device then you are not in flash mode or need to run the registy thing from above and try again.
+:exclamation: If you see a dialog "Hudl - Select what to do with the device", then you have connected your Hudl, but not in Flash mode.  Try again using one of the options above.
+
+<p align="center"><img src="images/hudl-connect-normal.jpg" alt="Hudl connecting normally" width="250"/></p>
+
+:exclamation: If you see a dialog "USB Device not recognised" then most likely you didn't correctly apply the registry key from step 1.  Apply it now and then re-connect your HUdl to your computer.
+
+<p align="center"><img src="images/hudl-connect-missing-reg.jpg" alt="Hudl connecting in flash mode without registry fix" width="250"/></p>
 </details>
 
 <details>
