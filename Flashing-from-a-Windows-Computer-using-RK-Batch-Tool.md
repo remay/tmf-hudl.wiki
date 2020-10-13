@@ -7,7 +7,7 @@ You need perform these steps (click on the '' to expand each step in turn:
 Working version: v4.5 (v4.7 and v4.8 did not work for me, nor did [v4.91](https://github.com/rockchip-linux/tools/raw/master/windows/DriverAssitant_v4.91.zip) - although these versions appear to install correctly
 they did not allow me to flash my Hudls)
 
-<p style="text-align: center;"><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
+<p align="center"><img src="images/driver-assistant.png" alt="Driver Assistant UI" width="250"/></p>
 
 2. Extract and run the assistant `DriverInstall.exe`, click 'install' button to install the drivers, accepting the dialogs as needed.
 If you have installed any other version, then click the 'uninstall' button first to remove the other version.
