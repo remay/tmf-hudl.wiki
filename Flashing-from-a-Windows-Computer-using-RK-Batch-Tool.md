@@ -47,7 +47,7 @@ Extract the `.img` file from the download.
 1. Connect your Hudl to your computer using a USB Cable and put it into bootloader/flashing mode:
     * Option A: With your Hudl powered off and not connected to the computer, press and hold the volume+
 button and keep holding it while connecting the USB cable to the computer.  Hold for another few seconds.
-    * Option B: With your HUdl in any state and connected to the computer by USB then hold the volume+
+    * Option B: With your Hudl in any state and connected to the computer by USB then hold the volume+
 button and press the reset button through the small hole on the back of the case (with a SIM removal tool or paperclip).
 
 <p align="center"><img src="images/reset-hole.jpg" alt="Hudl reset switch" width="250"/></p>
@@ -61,7 +61,7 @@ you will see a 'Rockusb Device' under the 'Class for rockusb devices' heading.
 
 <p align="center"><img src="images/hudl-connect-normal.jpg" alt="Hudl connecting normally" width="250"/></p>
 
-:exclamation: If you see a dialog "USB Device not recognised" then most likely you didn't correctly apply the registry key from step 1.  Apply it now and then re-connect your HUdl to your computer.
+:exclamation: If you see a dialog "USB Device not recognised" then most likely you didn't correctly apply the registry key from step 1.  Apply it now and then re-connect your Hudl to your computer.
 
 <p align="center"><img src="images/hudl-connect-missing-reg.jpg" alt="Hudl connecting in flash mode without registry fix" width="250"/></p>
 </details>
@@ -86,7 +86,7 @@ complete for both download and then verification.
 
 <p align="center"><img src="images/rkbatchtool-flashing.png" alt="Batch Tool - flashing" width="350"/></p>
 
-6. When the flash completes the tool shoild report success and reboot the Hudl - indicated by the square going grey to
+6. When the flash completes the tool should report success and reboot the Hudl - indicated by the square going grey to
 indicate that the Hudl is no longer in flash mode.
 
 <p align="center"><img src="images/rkbatchtool-flashed.png" alt="Batch Tool - flash complete" width="350"/></p>
@@ -96,20 +96,21 @@ indicate that the Hudl is no longer in flash mode.
 and cache partitions, before rebooting again ...
     * The second reboot should show the 'Powered by Android' screen, followed by the Hudl splashscreen.
 
-The first full boot will take longer than you are used to as teh device sets itself up for the first time.  If all is well you will
+The first full boot will take longer than you are used to as the device sets itself up for the first time.  If all is well you will
 end up at the desktop.
 </details>
 
 <details>
-<summary>Step 6: Perform the post install steps</summary>
+<summary>Step 6: Perform the post-install steps</summary>
 
-1. There is still a little bit of the old Tesco modification left:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
+1. There is still a little bit of the old Tesco customisationsleft:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
 2. Launch the Settings app from the App Drawer and:
-    * Set up a Wifi/internet connection
-    * Check the location settings, and agree to the privacy notice if needed.
-3. Give the device a bit of time (5 minutes) for the play store to update, and once updated launch the Play Store.
-5. You should now get a notification that Play Servers needs updating.  Click on the notification to open the correct page in the Play Store, and click 'Update' once the Play Services page appears.  Allow the update to complete.
-6. Go to the 'My Apps' section of the App Store and update all the other pre-installed applications.
+    * Turn on/Set up a Wifi/internet connection
+    * Check the 'Location access' settings, and agree to the privacy notice if needed.
+    * Add a Google Account to the device (needed to allow the Play Store to connect and update)
+3. Give the device a few minutes for the Play Store to update, and once updated launch it.  You can tell the update has happened as the Play Store Icon changes.
+5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.
+6. The Play Store should now automatically update all the other apps - you can check on progress in teh 'My apps & games' section of the PLay Store.
 
 Congratulations, you have turned an expensive paperweight back into a functioning Android Tablet.
 </details>
