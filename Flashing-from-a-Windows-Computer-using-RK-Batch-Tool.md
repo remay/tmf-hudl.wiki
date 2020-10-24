@@ -103,7 +103,7 @@ end up at the desktop.
 <details>
 <summary>Step 6: Perform the post-install steps</summary>
 
-1. There is still a little bit of the old Tesco customisationsleft:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
+1. There is still a little bit of the old Tesco customisations left:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
 2. Launch the Settings app from the App Drawer and:
     * Turn on/Set up a Wifi/internet connection
     * Check the 'Location access' settings, and agree to the privacy notice if needed.
