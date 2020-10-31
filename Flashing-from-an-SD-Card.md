@@ -18,8 +18,9 @@ in Step 1 to the SD card and rename it `update.img`.
 <summary>Step 3: Flash your Hudl from the SD card</summary>
 
 Turn off your Hudal and insert the SD card.  Boot your HUdl into 'Recovery' mode:
-<details>
+</details>
 
+<details>
 <summary>Step 6: Perform the post-install steps</summary>
 
 1. There is still a little bit of the old Tesco customisations left:  Step through the 3 screens answering 'No' to sharing with a child and 'OK' to the information.
