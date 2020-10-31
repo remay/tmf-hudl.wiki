@@ -3,7 +3,7 @@ You need perform these steps (click to expand each step in turn):
 <details>
 <summary>Step 1: Download and unpack the TMF Custom ROM Firmware</summary>
 
-Download the latest TMF Custom ROM from the [Releases page of this repository](https://github.com/remay/tmf-hudl-releases).
+Download the latest TMF Custom ROM from the [Releases page of this repository](https://github.com/remay/tmf-hudl/releases).
 Extract the `.img` file from the download.
 </details>
 
