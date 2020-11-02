@@ -18,7 +18,7 @@ in Step 1 to the SD card and **rename it `update.img`**.
 <summary>Step 3: Flash your Hudl from the SD card</summary>
 
 1. Turn off your Hudl, disconnect any USB cables and insert the SD card.
-2. Boot your Hudl into 'Recovery' mode by hold down the  Vol+ button while pressing the Power button for about 5 seconds.  Let go of the power button, then let go of the Vol+ button.  If you've done this right then you'll see the recovery menu.
+2. Boot your Hudl into 'Recovery' mode by holding down the  Vol+ button while pressing the Power button for about 5 seconds.  Let go of the power button, then let go of the Vol+ button.  If you've done this right then you'll see the recovery menu.
 3. Connect your Hudl to a power supply.
 4. Use the volume buttons to move up and down the list of options until the 'update rkimage from external storage' option is highlighted.  Select this option by clicking the power button.
 5. Wait for the new image to be flashed.   There are 2 possible sets of screens that may be seen depending on the version of the firmware currently on your device.
