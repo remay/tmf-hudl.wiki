@@ -38,7 +38,7 @@ in Step 1 to the SD card and **rename it `update.img`**.
     * Add a Google Account to the device (needed to allow the Play Store to connect and update)
 3. Give the device a few minutes for the Play Store to update, and once updated launch it.  You can tell the update has happened as the Play Store Icon changes.
 5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.
-6. The Play Store should now automatically update all the other apps - you can check on progress in teh 'My apps & games' section of the Play Store.
+6. The Play Store should now automatically update all the other apps - you can check on progress in the 'My apps & games' section of the Play Store.
 
 Congratulations, you have turned an expensive paperweight back into a functioning Android Tablet.
 </details>
