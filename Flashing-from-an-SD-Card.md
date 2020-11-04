@@ -11,7 +11,7 @@ Extract the `.img` file from the download.
 <summary>Step 2: Copy the TMF Custom ROM Image onto an SD Card</summary>
 
 Format an SD card big enough to take the image (1.5GB is big enough) as FAT32.  Copy the `.img` file downloaded
-in Step 1 to the SD card and **rename it `update.img`**.  [NOTE: Any FAT32 formatted SD Card will do (max 32GB according to the Hudl specifications) and there can be other files and directories on it, so long as the ROM is placed in the root of the drive and called `update.img`.
+in Step 1 to the SD card and **rename it `update.img`**.  [NOTE: Any FAT32 formatted SD Card will do (max 32GB according to the Hudl specifications) and there can be other files and directories on it, so long as the ROM is placed in the root of the drive and called `update.img`.]
 </details>
 
 <details>
