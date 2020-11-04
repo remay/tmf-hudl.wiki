@@ -24,6 +24,9 @@ in Step 1 to the SD card and **rename it `update.img`**.  [NOTE: Any FAT32 forma
 
 3. Connect your Hudl to a power supply.
 4. Use the volume buttons to move up and down the list of options until the 'update rkimage from external storage' option is highlighted.  Select this option by clicking the power button.
+
+<p align="center"><img src="images/recovery-menu-update-rkimage.png" alt="Initial Recovery Menu" width="250"/></p>
+
 5. Wait for the new image to be flashed.   There are 2 possible sets of screens that may be seen depending on the version of the firmware currently on your device.
    - Path 1: You'll see a number of lines of yellow text appear on the screen telling you about the progress, and then when complete you'll see the first option in the blue list of options highlighted.  Move on to (6)
    - Path 2: You'll see a yellow line or 2 appear quickly and the device will reboot (screen will go blank).  Wait and it should re-boot to a screen with an animated Android logo and the text 'applying new firmware'.   Wait for the firmware to be applied and the device will re-boot through the 'Powered by Android' and 'Hudl' boot screens to the desktop.  At this point power off your device an re-enter the recovery menu (follow the instructions in (2) above), and continue to (6).
