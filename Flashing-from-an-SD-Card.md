@@ -34,7 +34,7 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
 
    - Path 2: You'll see a yellow line or 2 appear quickly and the device will reboot (screen will go blank).  Wait, and it will re-boot to an  animated Android logo and the text 'Installing System Update...'.  At this point if you want to see the progress (as in Path 1), then hold the power button while you click the volume+ button, but you don't need to do this.  When complete the device will reboot.
 
-<p align="center"><img src="images/recovery-anitmation.png" alt="Animated System Imstall Screen" width="550"/></p>
+<p align="center"><img src="images/recovery-anitmation.png" alt="Animated System Install Screen" width="550"/></p>
 
 6. Your Hudl will show you the 'Powered by Android' and 'Hudl' boot screens and take you to the desktop.
 
@@ -53,6 +53,9 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
 <p align="center"><img src="images/google-play-store-old.png" alt="Old Play Store Icon" width="116"/>&nbsp;<img src="images/google-play-store-new.png" alt="New Play Store Icon" width="116"/></p>
 
 5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.  You may also get a notification 'Google+ need updating' - you can ignore this (or click it to dismiss it).
+
+<p align="center"><img src="images/post-install-notifications.png" alt="Post install notifications" width="550"/></p>
+
 6. The Play Store App should now automatically update all the other apps - you can check on progress in the 'My apps & games' section of the Play Store.
 7. If you continue to have problems with the Play Store then try following [these steps](https://support.google.com/googleplay/answer/7513003). I've also been recommended the [Play Services Info app](https://play.google.com/store/apps/details?id=com.weberdo.apps.serviceinfo) to check the status and apply updates to Play Services (but haven't tried it myself).
 
