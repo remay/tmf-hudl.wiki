@@ -48,9 +48,9 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
     * Turn on/Set up a Wifi/internet connection
     * Check the 'Location access' settings, and agree to the privacy notice if needed.
     * Add a Google Account to the device (needed to allow the Play Store to connect and update)
-3. Give the device a few minutes for the Play Store to update, and once updated launch it.  You can tell the update has happened as the Play Store Icon changes.  If the Play Store doesn't appear to be updating, then launch it and wait again.
+3. Give the device a few minutes for the Play Store to update, and once updated launch it.  You can tell the update has happened as the Play Store Icon changes (from old on the left below, to new on the right).  If the Play Store doesn't appear to be updating, then launch it and wait again.
 
-<p align="center"><img src="images/google-play-store-old.png" alt="Old Play Store Icon" width="116"/>-><img src="images/google-play-store-new.png" alt="New Play Store Icon" width="116"/></p>
+<p align="center"><img src="images/google-play-store-old.png" alt="Old Play Store Icon" width="116"/>&nbsp;<img src="images/google-play-store-new.png" alt="New Play Store Icon" width="116"/></p>
 
 5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.  You may also get a notification 'Google+ need updating' - you can ignore this (or click it to dismiss it).
 6. The Play Store App should now automatically update all the other apps - you can check on progress in the 'My apps & games' section of the Play Store.
