@@ -56,7 +56,7 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
 
 <p align="center"><img src="images/post-install-notifications.png" alt="Post install notifications" width="550"/></p>
 
-6. The Play Store App should now automatically update all the other apps - you can check on progress in the 'My apps & games' section of the Play Store.
+6. The Play Store App should now automatically update all the other apps - you can check on progress in the 'My apps & games' section of the Play Store.  You will be notified for any apps for which you need to approve new permissions.
 7. If you continue to have problems with the Play Store then try following [these steps](https://support.google.com/googleplay/answer/7513003). I've also been recommended the [Play Services Info app](https://play.google.com/store/apps/details?id=com.weberdo.apps.serviceinfo) to check the status and apply updates to Play Services (but haven't tried it myself).
 
 Congratulations, you have turned an expensive paperweight back into a functioning Android Tablet.
