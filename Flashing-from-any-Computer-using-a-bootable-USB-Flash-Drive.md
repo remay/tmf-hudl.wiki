@@ -1,4 +1,4 @@
-We'll need to perform these steps:
+You need perform these steps (click to expand each step in turn):
 
 <details>
 <summary>Step 1: Download the thumbdrive image</summary>
