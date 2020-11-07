@@ -3,23 +3,23 @@ We'll need to perform these steps:
 <details>
 <summary>Step 1: Download the thumbdrive image</summary>
 Details TBC.
-</detail>
+</details>
 
 <details>
 <summary>Step 2: Burn the thumbdrive image to a USB flash (or hard) drive</summary>
 Details TBC.
-</detail>
+</details>
 
 <details>
 <summary>Step 3: Boot a computer from the bootable USB drive</summary>
 Details TBC.
-</detail>
+</details>
 
 <details>
 <summary>Step 4: Follow the on-screen instructions</summary>
 Follow the instructions to connect your Hudl to the computer in flash mode, and flash your Hudl with the TMF Custom ROM.
 Details TBC.
-</detail>
+</details>
 
 <details>
 <summary>Step 5: Perform the post-install steps</summary>
