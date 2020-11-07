@@ -29,6 +29,9 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
 
 5. Wait for the new image to be flashed.   There are 2 possible sets of screens that may be displayed during the flashing process (depending on the version of the firmware currently on your device) but either way should end up with a working device with no further actions:
    - Path 1: You'll see a number of lines of yellow text appear on the screen telling you about the progress. When complete the device will reboot.
+
+<p align="center"><img src="images/recovery-tmf-reboot.png" alt="Initial Recovery Menu" width="350"/></p>
+
    - Path 2: You'll see a yellow line or 2 appear quickly and the device will reboot (screen will go blank).  Wait, and it will re-boot to an  animated Android logo and the text 'Installing System Update...'. At this point if you want to see the progress (as in Path 1), then hold the power button while you click the volume+ button.  When complete the device will reboot.
 6. Your Hudl will show you the 'Powered by Android' and 'Hudl' boot screens and take you to the desktop.
 
