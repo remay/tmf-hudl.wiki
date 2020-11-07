@@ -32,7 +32,7 @@ Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card 
 
 <p align="center"><img src="images/recovery-tmf-reboot.png" alt="Initial Recovery Menu" width="350"/></p>
 
-   - Path 2: You'll see a yellow line or 2 appear quickly and the device will reboot (screen will go blank).  Wait, and it will re-boot to an  animated Android logo and the text 'Installing System Update...'. At this point if you want to see the progress (as in Path 1), then hold the power button while you click the volume+ button.  When complete the device will reboot.
+   - Path 2: You'll see a yellow line or 2 appear quickly and the device will reboot (screen will go blank).  Wait, and it will re-boot to an  animated Android logo and the text 'Installing System Update...'.  At this point if you want to see the progress (as in Path 1), then hold the power button while you click the volume+ button, but you don't need to do this.  When complete the device will reboot.
 
 <p align="center"><img src="images/recovery-anitmation.png" alt="Initial Recovery Menu" width="350"/></p>
 
