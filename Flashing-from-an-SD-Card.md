@@ -10,7 +10,7 @@ Extract the `.img` file from the download.
 <details>
 <summary>Step 2: Copy the TMF Custom ROM Image onto a micro SDHC Card</summary>
 
-Ensure that the card has a high enough capacity to take the image (1.5GB spare space is sufficient) and is formatted as FAT32.
+Ensure that your SD card has a high enough capacity to take the image (1.5GB free space is sufficient) and is formatted as FAT32.
 Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card and **rename it `update.img`**.
 </details>
 
