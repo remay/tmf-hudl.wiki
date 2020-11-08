@@ -33,7 +33,7 @@ Details TBC.
 
 <p align="center"><img src="images/google-play-store-old.png" alt="Old Play Store Icon" width="116"/>&nbsp;<img src="images/google-play-store-new.png" alt="New Play Store Icon" width="116"/></p>
 
-5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.  You may also get a notification 'Google+ need updating' - you can ignore this (or click it to dismiss it).
+5. You should now get a notification to "Update Google Play Services".  Click on the notification and wait for the 'Google Play Services' page to open in the Play Store.  Click 'Update' on that page and allow the update to download and install.  You may also get a notification 'Google+ update required' - you can ignore this (or click it to dismiss it).
 
 <p align="center"><img src="images/post-install-notifications.png" alt="Post install notifications" width="550"/></p>
 
