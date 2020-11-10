@@ -1,7 +1,8 @@
+On June 26th, 2020, the certificate that backs connections to https://device.mobile.tesco.com/ expired. This causes all Tesco provided updates for Hudl 1 to fail to be served from this back end. On factory re-set the Hudl 1 setup wizard requires an update check to this back-end to complete successfully ... as this check fails, the wizard blocks, requesting the user to check their internet connection.  There is a more detailed write up of the issue on [Rob's site](https://rob.themayfamily.me.uk/hudl).
+
 If all you want to do is get your Hudl 1 working again, and flashing new firmware feels too daunting, then see if you can get it going in 10 minutes by following [these instructions](https://rob.themayfamily.me.uk/hudl/hudl-fix).
 
-Otherwise here are instructions for getting going again with the TMF Custom ROM - a modified firmware for your Hudl 1 device.
-
+Otherwise here are the instructions for getting going again with the TMF Custom ROM - a modified firmware for your Hudl 1 device:
 - The easiest way: [Flashing from an SD Card](https://github.com/remay/tmf-hudl/wiki/Flashing-from-an-SD-Card)
 - [Flashing from a Windows Computer using RockChip Batch Tool](https://github.com/remay/tmf-hudl/wiki/Flashing-from-a-Windows-Computer-using-RK-Batch-Tool)
 - [Flashing from any Computer using a bootable USB Flash Drive](https://github.com/remay/tmf-hudl/wiki/Flashing-from-any-Computer-using-a-bootable-USB-Flash-Drive)
