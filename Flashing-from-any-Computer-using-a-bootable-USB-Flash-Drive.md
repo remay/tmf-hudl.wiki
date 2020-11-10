@@ -9,16 +9,19 @@ The file will be named like `tmf-hudl-thumbdrive-vX.X.zip` Extract the `.img` fi
 
 <details>
 <summary>Step 2: Burn the thumbdrive image to a USB flash (or hard) drive</summary>
+
 Use [Rufus](https://rufus.ie/) (Windows only), [Etcher](https://www.balena.io/etcher/) (Multi-platform) or another image burning program to create a bootable  USB flash or hard drive.
 </details>
 
 <details>
 <summary>Step 3: Boot a computer from the bootable USB drive</summary>
+
 Turn off your computer and insert the USB drive into a USB port.   Turn on the computer and boot from the USB drive.  You may need to enter your computer BIOS to change the boot order and to enable 'legacy boot'.  Details of this are computer specific.
 </details>
 
 <details>
 <summary>Step 4: Follow the on-screen instructions</summary>
+
 Follow the instructions to connect your Hudl to the computer in flash mode, and flash your Hudl with the TMF Custom ROM.
 1. Accept liability.
 Press `y` and `<Enter>` to accept liability.
