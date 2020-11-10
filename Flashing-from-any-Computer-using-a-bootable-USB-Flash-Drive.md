@@ -27,26 +27,31 @@ Turn off your computer and insert the USB drive into a USB port.   Turn on the c
 
 Follow the instructions to connect your Hudl to the computer in flash mode, and flash your Hudl with the TMF Custom ROM.
 1. Accept liability.
+
 Press `y` and `<Enter>` to accept liability.
 
 <p align="center"><img src="images/thumb-step1.png" alt="Step 1" width="350"/></p>
 
 2. Connect your Hudl to the computer.
+
 Connect your Hudl to the computer using a USB Cable and then, while holding the Vol+ button press the reset button through the hole on the back.  Press `<Enter>` to start flashing.
 
 <p align="center"><img src="images/thumb-step2a.png" alt="Step 2: Waiting" width="350"/><img src="images/thumb-step2b.png" alt="Step 2: Wrogn mode" width="350"/><img src="images/thumb-step2c.png" alt="Step 2: Connected" width="350"/></p>
 
 3. Flash the TMF Custom Image
+
 Wait for the flash to complete.  Press `<Enter>` to Reboot.
 
 <p align="center"><img src="images/thumb-step3a.png" alt="Step 3: Start flash" width="350"/><img src="images/thumb-step3b.png" alt="Step 3: continue flashing" width="350"/><img src="images/thumb-step3c.png" alt="Step 3: flash finished" width="350"/></p>
 
 4. Reboot
+
 Your Hudl should reboot twice.  The first time you should see the 'Powered by Andriod' boot screen and then the recovery console with some yellow text about 'formatting ...', and then after the second reboot you should see the 'Powered by Android' followed by the 'Hudl' boot screens.  You should end up at the Android desktop.   Click `<Enter>` to view the post-install step information.
 
 <p align="center"><img src="images/thumb-step4.png" alt="Step 4" width="350"/></p>
 
 5. Perform the post install steps
+
 Perform the post-install steps (detailed below) before clicking `<Enter>` a final time to finish the flashing process.  Your computer should shut down and power off.  It is now safe to remove the USB drive.
 
 <p align="center"><img src="images/thumb-step5.png" alt="Step 5" width="350"/></p>
