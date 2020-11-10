@@ -1,6 +1,3 @@
-Changes from Stock Image
-=========================
-
 We use the final stock ROM `JDQ39.20140424.153851` as the basis for this ROM.  This ROM
 is not Rooted ... it is intended to be as close to the Stock Hudl as
 possible, but minus the branding and bits that no longer work.
