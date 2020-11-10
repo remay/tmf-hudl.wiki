@@ -68,7 +68,7 @@ from the repo root directory run
 
   >$ sudo ./build.sh
 
-Root permission is required to have enough priviledges to remove and correctly
+Root permission is required to have enough privileges to remove and correctly
 create files within the Android image. In short it does the following:
 
 1. Downloads the stock image (if not already downloaded), and unpacks it
@@ -83,3 +83,41 @@ modifications before running the build script again to re-pack.  Run
   >$ ./build.sh -h
 
 for information on available options.
+
+The build process generates 3 outputs, any of which may be used to flash to a
+Hudl, depending on your choice of flashing tools.  The build output can be
+found in `.tmf-rom-build\vX.X\' directory under the repo root directory.
+
+(1) Monolithic RockChip RKFW Image file (hudl.20140424.153851.tmf-custom-vX.X.img.zip)
+- unzip the file to get a *.img file
+- Flash the *.img file using 3rd party tools
+
+3rd party tools for flashing image files like this include
+1. Windows: RK Batch Tool - see https://github.com/remay/tmf-hudl/wiki/Flashing-from-a-Windows-Computer-using-RK-Batch-Tool
+2. Linux: RockChip upgrade_tool - http://opensource.rock-chips.com/wiki_Upgradetool
+
+(2) USB Bootable Flash Drive (tmf-hudl-thumbdrive-vX.X.zip)
+This constains a bootable flashdrive image that will walk you through the steps to flash your tablet.
+The image is based on Tiny Core Linux (http://tinycorelinux.net/)
+
+Extract and burn the image to a USB drive (1GB or bigger drive) using
+Rufus (Windows) - https://rufus.ie/
+Etcher (Multi-platform) - https://www.balena.io/etcher/
+
+Put the USB drive into a USB port on you computer and boot from it, and follow
+the instruction to connect your Hudl and flash it.
+More here: https://github.com/remay/tmf-hudl/wiki/Flashing-from-any-Computer-using-a-bootable-USB-Flash-Drive
+
+(3) The partition images are left by build.sh in the
+`.tmf-rm-build/vX.X/hudl.20140424.153851.tmf-custom-vX.X.img.dump/Image directory and can be
+flashed with the ./hudl-flash.sh script (which is a wrapper around
+rkflashtool, and is also the script used by the bootable USB flash drive.
+Run
+
+  >$ ./hudl-flash ./tmf-rom-build/vX.X/hudl.20140424.153851.tmf-custom-vX.X.img.dump/
+
+or 
+
+  >$ ./hudl-flash --help
+
+to see the options available.
