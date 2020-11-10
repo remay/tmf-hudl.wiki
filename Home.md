@@ -14,6 +14,8 @@ Otherwise here are the instructions for getting going again with the TMF Custom 
 3. Removes the non-functional and Tesco branded apps (those that still work can be re-installed from the Play Store if you want them)
 4. Removes the [T] Tesco launcher button from the navigation bar
 
+Additional details on the changes made are available [here](https://github.com/remay/tmf-hudl/wiki/Detailed-changes-from-the-Stock-Tesco-ROM).
+
 ## Building your own ROM
 
 Find out about the [Environment and Tools](https://github.com/remay/tmf-hudl/wiki/Tools-and-Environment-for-building-TMF-Custom-ROM) needed.
