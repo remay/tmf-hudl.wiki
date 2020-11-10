@@ -2,23 +2,33 @@ You need perform these steps (click to expand each step in turn):
 
 <details>
 <summary>Step 1: Download the thumbdrive image</summary>
-Details TBC.
+Download the latest TMF Custom ROM thumbdrive image from the [Releases page of this repository](https://github.com/remay/tmf-hudl/releases).
+The file will be named like `tmf-hudl-thumbdrive-vX.X.zip` Extract the `.img` file from the download.
 </details>
 
 <details>
 <summary>Step 2: Burn the thumbdrive image to a USB flash (or hard) drive</summary>
-Details TBC.
+Use [Rufus](https://rufus.ie/) (Windows only), [Etcher](https://www.balena.io/etcher/) (Multi-platform) or another image burning program to create a bootable  USB flash or hard drive.
 </details>
 
 <details>
 <summary>Step 3: Boot a computer from the bootable USB drive</summary>
-Details TBC.
+Turn off your computer and insert the USB drive into a USB port.   Turn on the computer and boot from the USB drive.  You may need to enter your computer BIOS to change the boot order and to enable 'legacy boot'.  Details of this are computer specific.
 </details>
 
 <details>
 <summary>Step 4: Follow the on-screen instructions</summary>
 Follow the instructions to connect your Hudl to the computer in flash mode, and flash your Hudl with the TMF Custom ROM.
-Details TBC.
+1. Accept liability.
+Press `y` and `<Enter>` to accept liability.
+2. Connect your Hudl to the computer.
+Connect your Hudl to the computer using a USB Cable and then, while holding the Vol+ button press the reset button through the hole on the back.  Press `<Enter>` to start flashing.
+3. Flash the TMF Custom Image
+Wait for the flash to complete.  Press `<Enter>` to Reboot.
+4. Reboot
+Your Hudl should reboot twice.  The first time you should see the 'Powered by Andriod' boot screen and then the recovery console with some yellow text about 'formatting ...', and then after the second reboot you should see the 'Powered by Android' followed by the 'Hudl' boot screens.  You should end up at the Android desktop.   Click `<Enter>` to view the post-install step information.
+5. Perform the post install steps
+Perform the post-install steps (detailed below) before clicking `<Enter>` a final time to finish the flashing process.  Your computer should shut down and power off.  It is now safe to remove the USB drive.
 </details>
 
 <details>
