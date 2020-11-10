@@ -2,6 +2,7 @@ You need perform these steps (click to expand each step in turn):
 
 <details>
 <summary>Step 1: Download the thumbdrive image</summary>
+
 Download the latest TMF Custom ROM thumbdrive image from the [Releases page of this repository](https://github.com/remay/tmf-hudl/releases).
 The file will be named like `tmf-hudl-thumbdrive-vX.X.zip` Extract the `.img` file from the download.
 </details>
