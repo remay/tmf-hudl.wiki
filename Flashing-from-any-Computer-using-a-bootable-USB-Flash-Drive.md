@@ -17,6 +17,9 @@ Use [Rufus](https://rufus.ie/) (Windows only), [Etcher](https://www.balena.io/et
 <summary>Step 3: Boot a computer from the bootable USB drive</summary>
 
 Turn off your computer and insert the USB drive into a USB port.   Turn on the computer and boot from the USB drive.  You may need to enter your computer BIOS to change the boot order and to enable 'legacy boot'.  Details of this are computer specific.
+
+<p align="center"><img src="images/bios-1-hpbootscreen.png" alt="HP BIOS Screen" width="350"/><img src="images/bios-2-bootorder.png" alt="BIOS Boot Order Screen" width="350"/></p>
+<p align="center"><img src="images/boot-1-syslinux.png" alt="Syslinux boot screen" width="350"/><img src="images/boot-2-tceboot.png" alt="Tiny Core Linux Boot Screen" width="350"/></p>
 </details>
 
 <details>
