@@ -1,4 +1,4 @@
-There are other tools available for flashing - see 04-INSTALL for more infomration.
+This page described the tools and process for developers building a custom ROM.  If you just want to download and install a pre-built image then go to the [main Wiki page](https://github.com/remay/tmf-hudl/wiki) and choose how you want to install.
 
 
 (1) Tools to build the image:
