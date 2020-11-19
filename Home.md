@@ -19,7 +19,3 @@ Additional details on the changes made are available [here](https://github.com/r
 ## Building your own ROM
 
 Find out about the [Environment and Tools](https://github.com/remay/tmf-hudl/wiki/Tools-and-Environment-for-building-TMF-Custom-ROM) needed.
-
-## Licensing
-
-My work is released under a [MIT Licence](https://github.com/remay/tmf-hudl/blob/main/LICENSE).  If you make commercial use of this (or even if you just used it to rescue your old Hudl) then perhaps you'd consider buying me a coffee? [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T62Q3TS)
