@@ -9,7 +9,7 @@ Otherwise here are the instructions for getting going again with the TMF Custom 
 
 ## What this custom firmware does
 
-1. Removes the annoying start-up sound, and adds branding to the start-up splashscreen so that it's easy to tell that this modified firware is installed.
+1. Removes the annoying start-up sound, and adds branding to the start-up splashscreen so that it's easy to tell that this modified firmware is installed.
 2. Disables the Setup Wizard, so that on first boot you end up directly at the desktop.  There are a few post install steps that you should take.
 3. Removes the non-functional and Tesco branded apps (those that still work can be re-installed from the Play Store if you want them)
 4. Removes the [T] Tesco launcher button from the navigation bar
