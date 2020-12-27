@@ -38,13 +38,15 @@ This page described the tools and process for developers building a custom ROM. 
 
   >$ sudo apt-get install android-sdk-platform-tools
 
-  After installing add the following to /lib/udev/rules.d/51-android.rules if
+  After installing add the following to `/lib/udev/rules.d/51-android.rules` if
   there is not an entry for these venodrs/products, this will allow use of both
 
-  #Archos (Tesco Hudl - needed to allow adb to work without root permission)
-  SUBSYSTEM=="usb", ATTR{idVendor}=="0e79", ENV{adb_user}="yes"
-  #Rockchip RK3188(Hudl in bootloader/flash mode - needed to allow rkflashtool to work without root permission)
-  SUBSYSTEM=="usb", ATTR{idVendor}=="2207", ATTR{idProduct}=="310b", ENV{adb_user}="yes"
+```
+#Archos (Tesco Hudl - needed to allow adb to work without root permission)
+SUBSYSTEM=="usb", ATTR{idVendor}=="0e79", ENV{adb_user}="yes"
+#Rockchip RK3188(Hudl in bootloader/flash mode - needed to allow rkflashtool to work without root permission)
+SUBSYSTEM=="usb", ATTR{idVendor}=="2207", ATTR{idProduct}=="310b", ENV{adb_user}="yes"
+```
 
 (b) rkflashtool
   used by tmf-flash.sh to actually flash the image to the device.  Can do 'partial'
@@ -109,7 +111,7 @@ the instruction to connect your Hudl and flash it.
 More here: https://github.com/remay/tmf-hudl/wiki/Flashing-from-any-Computer-using-a-bootable-USB-Flash-Drive
 
 (3) The partition images are left by build.sh in the
-`.tmf-rm-build/vX.X/hudl.20140424.153851.tmf-custom-vX.X.img.dump/Image directory and can be
+`.tmf-rm-build/vX.X/hudl.20140424.153851.tmf-custom-vX.X.img.dump/Image` directory and can be
 flashed with the ./hudl-flash.sh script (which is a wrapper around
 rkflashtool, and is also the script used by the bootable USB flash drive.
 Run
