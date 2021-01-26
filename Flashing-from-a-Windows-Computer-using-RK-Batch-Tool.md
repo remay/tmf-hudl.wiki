@@ -20,7 +20,7 @@ advertising itself as USB v2.1 compatible, but not following the spec correctly.
 Copy this text into a file with a `.reg` extension and double click it, accepting the warnings, to apply the change to the registry:
 ```
 Windows Registry Editor Version 5.00
-[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\usbflags\2207300B0100]
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\usbflags\2207310B0100]
 "SkipBOSDescriptorQuery"=hex:01,00,00,00
 ```
 <p align="center"><img src="images/reg-uac.png" alt="Registry Edit UAC" width="250"/><img src="images/reg-warning.png" alt="Registry Edit Warning" width="250"/><img src="images/reg-done.png" alt="Registry Edit Done" width="250"/></p>
