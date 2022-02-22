@@ -41,7 +41,7 @@ Follow the instructions to connect your Hudl to the computer in flash mode, and 
 
 <p align="center"><img src="images/thumb-step3a.png" alt="Step 3: Start flash" width="350"/><img src="images/thumb-step3b.png" alt="Step 3: continue flashing" width="350"/><img src="images/thumb-step3c.png" alt="Step 3: flash finished" width="350"/></p>
 
-4. Your Hudl should reboot twice.  The first time you should see the 'Powered by Andriod' boot screen and then the recovery console with some yellow text about 'formatting ...', and then after the second reboot you should see the 'Powered by Android' followed by the 'Hudl' boot screens.  You should end up at the Android desktop.   Click `<Enter>` to view the post-install step information.
+4. Your Hudl should reboot twice.  The first time you should see the 'Powered by Android' boot screen and then the recovery console with some yellow text about 'formatting ...', and then after the second reboot you should see the 'Powered by Android' followed by the 'Hudl' boot screens.  You should end up at the Android desktop.   Click `<Enter>` to view the post-install step information.
 
 <p align="center"><img src="images/thumb-step4.png" alt="Step 4" width="350"/></p>
 
