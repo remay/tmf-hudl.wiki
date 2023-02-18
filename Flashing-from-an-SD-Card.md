@@ -15,6 +15,8 @@ Extract the `.img` file from the download.
 
 Ensure that your SD card has a high enough capacity to take the image (1.5GB free space is sufficient) and is formatted as FAT32.
 Copy the TMF Custom ROM `.img` file extracted in Step 1 to the root of the card and **rename it `update.img`**.
+
+:exclamation: When renaming the file remember that be default Explorer hides known file extensions (and `.img` is one of the known extensions) so it is easy to name your file `update.img.img` rather than `update.img`.  You can double check by going to the 'View' toolbar/ribbon and checking the name of the file while the 'File name extensions' checkbox is checked.
 </details>
 
 <details>
